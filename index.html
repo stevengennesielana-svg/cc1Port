@@ -381,7 +381,7 @@
     .photo-inner-canvas {
       width: 100%;
       height: 100%;
-      background: #06090e;
+      background: #0f172a;
       border: 1px solid var(--border);
       border-radius: 8px;
       display: flex;
@@ -394,14 +394,16 @@
     .photo-inner-canvas img {
       width: 100%;
       height: 100%;
-      object-fit: contain;
+      object-fit: cover;
+      object-position: center 15%;
+      transform: scale(1.06);
       display: block;
       filter: none !important;
       transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .photo-outer-border:hover .photo-inner-canvas img {
-      transform: scale(1.025);
+      transform: scale(1.09);
     }
 
     .hero-content {
@@ -2322,6 +2324,10 @@
                   <span class="info-value solid-clean">Sagittarius</span>
                 </div>
                 <div class="info-row">
+                  <span class="info-label">Race</span>
+                  <span class="info-value solid-clean">Asian</span>
+                </div>
+                <div class="info-row">
                   <span class="info-label">Nationality</span>
                   <span class="info-value solid-clean">Filipino</span>
                 </div>
@@ -2340,10 +2346,6 @@
                 <div class="info-row">
                   <span class="info-label">Height</span>
                   <span class="info-value solid-clean">5'4</span>
-                </div>
-                <div class="info-row">
-                  <span class="info-label">Weight / BMI</span>
-                  <span class="info-value solid-clean">58 kg (Normal)</span>
                 </div>
               </div>
             </div>
@@ -2376,6 +2378,18 @@
                   <span class="info-value" style="color: var(--muted);">09456379988</span>
                 </div>
                 <div class="info-row">
+                  <span class="info-label">Weight / BMI</span>
+                  <span class="info-value solid-clean">58 kg (Normal)</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-label">Foot Size</span>
+                  <span class="info-value solid-clean">35</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-label">Skin Color</span>
+                  <span class="info-value solid-clean">Brown</span>
+                </div>
+                <div class="info-row">
                   <span class="info-label">Eye Color</span>
                   <span class="info-value solid-clean">Dark Brown</span>
                 </div>
@@ -2384,8 +2398,12 @@
                   <span class="info-value solid-clean">Black</span>
                 </div>
                 <div class="info-row">
-                  <span class="info-label">Allergies / Fav</span>
-                  <span class="info-value solid-clean">None / Blue</span>
+                  <span class="info-label">Allergies</span>
+                  <span class="info-value solid-clean">None</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-label">Fav Color</span>
+                  <span class="info-value solid-clean">Blue</span>
                 </div>
                 <div class="info-row span-2">
                   <span class="info-label">Hobbies</span>
