@@ -83,8 +83,12 @@
       will-change: transform;
     }
 
-    button, a, .home-timeline-card, .dossier-card, .spec-item, input, textarea, .achievement-card, .ach-thumb-slot, .achievement-thumb-box, .lightbox-nav-btn, .school-node-card, .fnf-card, .reel-item-card {
+    button, a, .home-timeline-card, .dossier-card, .spec-item, input, textarea, .fnf-card {
       cursor: url("data:image/svg+xml,%3Csvg width='28' height='28' viewBox='0 0 28 28' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='14' cy='14' r='10' stroke='%23f59e0b' stroke-width='2'/%3E%3Ccircle cx='14' cy='14' r='3.5' fill='%23ffffff'/%3E%3Cpath d='M14 0v6M14 22v6M0 14h6M22 14h6' stroke='%23f59e0b' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") 14 14, pointer !important;
+    }
+
+    .achievement-card, .achievement-thumb-box, .achievement-thumb-box img, .school-node-card, .reel-item-card {
+      cursor: default !important;
     }
 
     .gradient-text {
@@ -278,8 +282,8 @@
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
-      padding: 0.65rem 2.2rem 0.55rem;
-      max-width: 1580px;
+      padding: 0.65rem 1.8rem 0.55rem;
+      max-width: 1620px;
       width: 100%;
       margin: 0 auto;
       position: relative;
@@ -290,7 +294,7 @@
     .views-wrapper {
       flex: 1;
       width: 100%;
-      max-width: 1480px;
+      max-width: 1560px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -703,7 +707,7 @@
       display: flex;
       align-items: baseline;
       gap: 0.9rem;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.55rem;
       max-width: 1380px;
       width: 100%;
       margin-left: auto;
@@ -711,18 +715,18 @@
     }
 
     #view-personal-info .mono-tag {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
     }
 
     #view-personal-info .section-title {
-      font-size: 1.7rem;
+      font-size: 1.75rem;
       margin-bottom: 0;
     }
 
     .about-dossier {
       display: flex;
       flex-direction: column;
-      gap: 0.65rem;
+      gap: 0.75rem;
       width: 100%;
       max-width: 1380px;
       margin: 0 auto;
@@ -733,10 +737,10 @@
       border: 1px solid transparent;
       background: linear-gradient(var(--card-bg), var(--card-bg)) padding-box, var(--gradient-primary) border-box;
       border-radius: 14px;
-      padding: 0.75rem 1.35rem;
+      padding: 0.85rem 1.4rem;
       display: grid;
       grid-template-columns: auto 1fr auto;
-      gap: 1.3rem;
+      gap: 1.35rem;
       align-items: center;
       box-shadow: var(--glow);
       position: relative;
@@ -751,8 +755,8 @@
 
     .dossier-avatar-wrapper {
       position: relative;
-      width: 82px;
-      height: 82px;
+      width: 92px;
+      height: 92px;
       flex-shrink: 0;
     }
 
@@ -804,29 +808,29 @@
     }
 
     .dossier-headline h3 {
-      font-size: 1.24rem;
+      font-size: 1.3rem;
       font-weight: 800;
       color: #ffffff !important;
       letter-spacing: -0.02em;
-      margin-bottom: 0.16rem;
+      margin-bottom: 0.2rem;
     }
 
     .dossier-headline p {
-      font-size: 0.83rem;
+      font-size: 0.86rem;
       color: var(--muted);
-      line-height: 1.36;
+      line-height: 1.42;
     }
 
     .dossier-tags {
       display: flex;
       flex-direction: column;
-      gap: 0.36rem;
+      gap: 0.4rem;
       align-items: flex-end;
     }
 
     .dossier-badge {
       font-family: 'Fira Code', monospace;
-      font-size: 0.72rem;
+      font-size: 0.74rem;
       background: var(--gradient-subtle);
       border: 1px solid rgba(245, 158, 11, 0.3);
       color: var(--accent);
@@ -845,7 +849,7 @@
     .dossier-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 0.68rem 1.2rem;
+      gap: 0.85rem 1.25rem;
       width: 100%;
     }
 
@@ -853,10 +857,10 @@
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 0.72rem 1.25rem;
+      padding: 0.88rem 1.35rem;
       display: flex;
       flex-direction: column;
-      gap: 0.38rem;
+      gap: 0.5rem;
       transition: all 0.25s ease;
       position: relative;
     }
@@ -873,27 +877,27 @@
       align-items: center;
       justify-content: space-between;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      padding-bottom: 0.28rem;
+      padding-bottom: 0.38rem;
     }
 
     .dossier-card-header h4 {
       font-family: 'Fira Code', monospace;
-      font-size: 0.82rem;
+      font-size: 0.86rem;
       color: var(--accent);
       font-weight: 700;
       letter-spacing: 0.04em;
     }
 
     .dossier-card .badge-pill {
-      font-size: 0.68rem;
+      font-size: 0.7rem;
       padding: 2px 10px;
     }
 
     .info-table {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 0.2rem 1.25rem;
-      font-size: 0.78rem;
+      gap: 0.32rem 1.35rem;
+      font-size: 0.83rem;
     }
 
     .info-row {
@@ -901,8 +905,8 @@
       justify-content: space-between;
       align-items: baseline;
       border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
-      padding-bottom: 0.12rem;
-      gap: 0.45rem;
+      padding-bottom: 0.18rem;
+      gap: 0.6rem;
     }
 
     .info-row.span-2 {
@@ -912,9 +916,9 @@
     .info-label {
       font-family: 'Fira Code', monospace;
       color: var(--muted);
-      font-size: 0.67rem;
+      font-size: 0.72rem;
       text-transform: uppercase;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.03em;
       flex-shrink: 0;
     }
 
@@ -933,16 +937,16 @@
     .dossier-spec-list {
       display: flex;
       flex-direction: column;
-      gap: 0.3rem;
+      gap: 0.38rem;
     }
 
     .spec-item {
       font-family: 'Fira Code', monospace;
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 5px 12px;
+      padding: 6px 12px;
       border-radius: 8px;
       transition: all 0.2s ease;
       display: block;
@@ -958,57 +962,57 @@
 
     @media (min-width: 1195px) and (max-height: 820px) {
       .pi-header-bar {
-        margin-bottom: 0.28rem;
+        margin-bottom: 0.35rem;
       }
       #view-personal-info .section-title {
-        font-size: 1.42rem;
+        font-size: 1.5rem;
       }
       .about-dossier {
-        gap: 0.42rem;
+        gap: 0.52rem;
       }
       .dossier-banner {
-        padding: 0.54rem 1.1rem;
+        padding: 0.65rem 1.2rem;
       }
       .dossier-avatar-wrapper {
-        width: 64px;
-        height: 64px;
+        width: 74px;
+        height: 74px;
       }
       .dossier-headline h3 {
-        font-size: 1.1rem;
+        font-size: 1.15rem;
       }
       .dossier-headline p {
-        font-size: 0.76rem;
-        line-height: 1.3;
+        font-size: 0.8rem;
+        line-height: 1.35;
       }
       .dossier-grid {
-        gap: 0.46rem 0.95rem;
+        gap: 0.6rem 1.05rem;
       }
       .dossier-card {
-        padding: 0.52rem 1.05rem;
-        gap: 0.26rem;
+        padding: 0.68rem 1.15rem;
+        gap: 0.38rem;
       }
       .dossier-card-header {
-        padding-bottom: 0.2rem;
+        padding-bottom: 0.28rem;
       }
       .dossier-card-header h4 {
-        font-size: 0.76rem;
+        font-size: 0.8rem;
       }
       .info-table {
-        gap: 0.14rem 1rem;
-        font-size: 0.72rem;
+        gap: 0.22rem 1.1rem;
+        font-size: 0.78rem;
       }
       .info-row {
-        padding-bottom: 0.08rem;
+        padding-bottom: 0.12rem;
       }
       .info-label {
-        font-size: 0.62rem;
+        font-size: 0.67rem;
       }
       .dossier-spec-list {
-        gap: 0.2rem;
+        gap: 0.28rem;
       }
       .spec-item {
-        padding: 3.8px 10px;
-        font-size: 0.68rem;
+        padding: 4.5px 10px;
+        font-size: 0.72rem;
       }
     }
 
@@ -1194,9 +1198,9 @@
     }
 
     /* ============================================================
-       CREATIVE SIDE-BY-SIDE ACHIEVEMENTS SHOWCASE:
+       ACHIEVEMENTS SHOWCASE:
        LEFT: "MY SCHOOLS" TOWER
-       MIDDLE: 3 ACHIEVEMENT BOXES (ELEMENTARY, JHS & SHS, CONTEST)
+       MIDDLE: EXPANDED WIDTH 3 COLUMNS (ELEM -> CONTEST) WITH BIGGER CLEAR PICTURES (NON-EXPANDABLE)
        RIGHT: VERTICAL UPWARD-SCROLLING LOOP REEL BESIDE CONTEST
        ============================================================ */
     #view-achievements.active-panel {
@@ -1204,17 +1208,34 @@
       flex-direction: column;
       height: 100%;
       justify-content: center;
-      padding: 0.2rem 0;
+      padding: 0.15rem 0;
+    }
+
+    .ach-header-bar {
+      display: flex;
+      align-items: baseline;
+      gap: 0.9rem;
+      margin-bottom: 0.45rem;
+      width: 100%;
+    }
+
+    #view-achievements .mono-tag {
+      font-size: 0.8rem;
+    }
+
+    #view-achievements .section-title {
+      font-size: 1.65rem;
+      margin-bottom: 0;
     }
 
     .achievements-master-layout {
       display: grid;
-      grid-template-columns: 310px 1fr 270px;
-      gap: 1.15rem;
+      grid-template-columns: 265px 1.35fr 225px;
+      gap: 0.95rem;
       width: 100%;
       flex: 1;
-      max-height: calc(100vh - 245px);
-      min-height: 440px;
+      max-height: calc(100vh - 200px);
+      min-height: 450px;
     }
 
     /* Left Panel: Creative Cybernetic "My Schools" Tower (Bottom-to-Top) */
@@ -1236,7 +1257,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0.7rem 1rem;
+      padding: 0.62rem 0.85rem;
       background: rgba(6, 9, 14, 0.85);
       border-bottom: 1px solid var(--border);
       flex-shrink: 0;
@@ -1244,7 +1265,7 @@
 
     .schools-tower-title {
       font-family: 'Fira Code', monospace;
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       font-weight: 700;
       letter-spacing: 0.05em;
       text-transform: uppercase;
@@ -1255,33 +1276,31 @@
 
     .schools-tower-badge {
       font-family: 'Fira Code', monospace;
-      font-size: 0.64rem;
+      font-size: 0.6rem;
       color: var(--cyan);
       background: rgba(56, 189, 248, 0.1);
       border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 2px 8px;
+      padding: 2px 7px;
       border-radius: 9999px;
       font-weight: 700;
     }
 
-    /* Stack with column-reverse so item 01 (Natividad Central) sits at the BOTTOM and item 03 (UC) sits at the TOP */
     .schools-tower-body {
       flex: 1;
       display: flex;
       flex-direction: column-reverse;
       justify-content: space-between;
-      padding: 0.85rem 0.9rem 0.85rem 1.25rem;
-      gap: 0.42rem;
+      padding: 0.72rem 0.75rem 0.72rem 1.05rem;
+      gap: 0.35rem;
       position: relative;
     }
 
-    /* Vertical Glowing Telemetry Spine along the left side */
     .schools-tower-body::before {
       content: '';
       position: absolute;
-      left: 22px;
-      top: 28px;
-      bottom: 28px;
+      left: 18px;
+      top: 26px;
+      bottom: 26px;
       width: 2px;
       background: linear-gradient(to top, #38bdf8 0%, #8b5cf6 50%, #f59e0b 100%);
       box-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
@@ -1291,32 +1310,30 @@
     .school-node-card {
       background: rgba(15, 23, 42, 0.88);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 0.62rem 0.78rem;
+      border-radius: 13px;
+      padding: 0.54rem 0.65rem;
       display: flex;
       align-items: center;
-      gap: 0.75rem;
+      gap: 0.6rem;
       position: relative;
       z-index: 2;
-      margin-left: 14px;
+      margin-left: 12px;
       transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
       flex: 1;
     }
 
-    /* Glowing Node Dot pinned onto the vertical spine */
     .school-node-card::before {
       content: '';
       position: absolute;
-      left: -17px;
+      left: -16px;
       top: 50%;
       transform: translateY(-50%);
-      width: 10px;
-      height: 10px;
+      width: 9px;
+      height: 9px;
       border-radius: 50%;
       background: var(--cyan);
       border: 2px solid var(--bg);
       box-shadow: 0 0 10px var(--cyan);
-      transition: all 0.25s ease;
     }
 
     .school-node-card.tier-mid::before {
@@ -1332,44 +1349,22 @@
     .school-node-card:hover {
       border-color: transparent;
       background: linear-gradient(#131d36, #131d36) padding-box, var(--gradient-primary) border-box;
-      transform: translateX(5px);
+      transform: translateX(4px);
       box-shadow: var(--glow);
     }
 
-    .school-node-card:hover::before {
-      transform: translateY(-50%) scale(1.35);
-      background: var(--accent);
-    }
-
-    /* Creative Corner-Bracket Frame for each School Logo */
     .school-logo-orb {
-      width: 54px;
-      height: 54px;
-      border-radius: 12px;
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
       background: #05080f;
       border: 1px solid rgba(56, 189, 248, 0.28);
-      padding: 5px;
+      padding: 4px;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      position: relative;
       overflow: hidden;
-      transition: all 0.25s ease;
-    }
-
-    .school-logo-orb::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      border-radius: 12px;
-      box-shadow: inset 0 0 12px rgba(56, 189, 248, 0.15);
-      pointer-events: none;
-    }
-
-    .school-node-card:hover .school-logo-orb {
-      border-color: var(--accent);
-      transform: scale(1.06);
     }
 
     .school-logo-orb img {
@@ -1382,21 +1377,14 @@
     .school-node-details {
       display: flex;
       flex-direction: column;
-      gap: 0.16rem;
+      gap: 0.12rem;
       min-width: 0;
       flex: 1;
     }
 
-    .school-node-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4px;
-    }
-
     .school-stage-pill {
       font-family: 'Fira Code', monospace;
-      font-size: 0.6rem;
+      font-size: 0.58rem;
       font-weight: 700;
       color: var(--cyan);
       letter-spacing: 0.05em;
@@ -1407,30 +1395,17 @@
       color: var(--accent);
     }
 
-    .school-expand-icon {
-      font-family: 'Fira Code', monospace;
-      font-size: 0.66rem;
-      color: var(--muted);
-      opacity: 0.65;
-      transition: opacity 0.2s ease, color 0.2s ease;
-    }
-
-    .school-node-card:hover .school-expand-icon {
-      opacity: 1;
-      color: var(--cyan);
-    }
-
     .school-node-details h4 {
-      font-size: 0.86rem;
+      font-size: 0.8rem;
       font-weight: 800;
       color: var(--text);
-      line-height: 1.2;
+      line-height: 1.18;
     }
 
     .school-node-details p {
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       color: var(--muted);
-      line-height: 1.3;
+      line-height: 1.25;
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
@@ -1440,204 +1415,244 @@
     .school-uplink-step {
       display: flex;
       align-items: center;
-      padding-left: 32px;
+      padding-left: 26px;
       font-family: 'Fira Code', monospace;
-      font-size: 0.62rem;
+      font-size: 0.58rem;
       color: var(--accent);
       letter-spacing: 0.08em;
       opacity: 0.8;
       user-select: none;
     }
 
-    /* Middle Area: Your 3 Achievement Boxes */
+    /* Middle Area: Wide 3-Column Achievement Board (Elem -> Contest) */
     .achievements-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
+      gap: 0.9rem;
       width: 100%;
       height: 100%;
     }
 
     .achievement-card {
-      background: var(--card-bg);
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.96) 0%, rgba(8, 13, 22, 0.98) 100%);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      overflow: hidden;
+      border-top: 3px solid var(--accent);
+      border-radius: 16px;
+      padding: 0.7rem 0.82rem;
       display: flex;
       flex-direction: column;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      position: relative;
+      gap: 0.45rem;
       height: 100%;
+      overflow: hidden;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42);
     }
 
-    .achievement-card:hover {
-      border-color: transparent;
-      background: linear-gradient(var(--card-bg), var(--card-bg)) padding-box, var(--gradient-primary) border-box;
-      transform: translateY(-3px);
-      box-shadow: var(--glow);
+    .achievement-card.col-cyan {
+      border-top-color: var(--cyan);
     }
 
-    .ach-card-top-bar {
+    .achievement-card.col-grad {
+      border-top: 3px solid transparent;
+      background: linear-gradient(180deg, #0f172a 0%, #080d16 100%) padding-box, var(--gradient-primary) border-box;
+    }
+
+    .ach-ref-header {
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: space-between;
-      padding: 0.65rem 0.85rem;
-      background: rgba(6, 9, 14, 0.7);
-      border-bottom: 1px solid var(--border);
+      text-align: center;
+      gap: 0.14rem;
       flex-shrink: 0;
     }
 
-    .ach-cat-title {
-      font-family: 'Fira Code', monospace;
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--cyan);
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .ach-counter-pill {
-      font-family: 'Fira Code', monospace;
-      font-size: 0.66rem;
-      background: var(--gradient-subtle);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      color: var(--accent);
-      padding: 2px 8px;
-      border-radius: 9999px;
-      font-weight: 700;
-    }
-
-    .achievement-thumb-box {
-      width: 100%;
-      flex: 1;
-      min-height: 195px;
-      background: #04060a;
-      position: relative;
-      overflow: hidden;
-      border-bottom: 1px solid var(--border);
+    .ach-ref-emblem {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #05080f;
+      border: 1.5px solid rgba(245, 158, 11, 0.45);
+      padding: 3px;
       display: flex;
       align-items: center;
       justify-content: center;
+    }
+
+    .achievement-card.col-cyan .ach-ref-emblem {
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .ach-ref-emblem img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .ach-ref-step {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .ach-ref-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.18;
+    }
+
+    .achievement-card.col-cyan .ach-ref-title {
+      color: var(--cyan);
+    }
+
+    .ach-ref-sub {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.62rem;
+      color: var(--muted);
+      line-height: 1.2;
+    }
+
+    /* Big, clear auto-advancing picture stage (whole picture visible, non-expandable) */
+    .achievement-thumb-box {
+      width: 100%;
+      height: 218px;
+      background: #030508;
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      border-radius: 12px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px 6px 28px;
+      flex-shrink: 0;
+    }
+
+    .achievement-card.col-cyan .achievement-thumb-box {
+      border-color: rgba(56, 189, 248, 0.32);
     }
 
     .achievement-thumb-box img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
-      animation: panLeftRight 8s ease-in-out infinite;
+      border-radius: 6px;
+      transition: opacity 0.3s ease;
     }
 
-    .achievement-overlay-hint {
+    .ach-auto-bar {
       position: absolute;
-      inset: 0;
-      background: rgba(6, 9, 14, 0.6);
+      bottom: 4px;
+      left: 5px;
+      right: 5px;
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 6px;
-      opacity: 0;
-      transition: opacity 0.2s ease;
-      font-family: 'Fira Code', monospace;
-      font-size: 0.72rem;
-      color: var(--cyan);
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .achievement-thumb-box:hover .achievement-overlay-hint {
-      opacity: 1;
-    }
-
-    .achievement-body {
-      padding: 0.75rem 0.9rem 0.85rem;
-      display: flex;
-      flex-direction: column;
       justify-content: space-between;
-      gap: 0.45rem;
+      gap: 4px;
+      background: rgba(6, 9, 14, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      padding: 3px 7px;
+      pointer-events: none;
+    }
+
+    .ach-auto-title {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.62rem;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .ach-counter-pill {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.6rem;
+      background: var(--gradient-subtle);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      color: var(--accent);
+      padding: 1px 6px;
+      border-radius: 9999px;
+      font-weight: 700;
       flex-shrink: 0;
     }
 
-    .ach-info-group h4 {
-      font-size: 0.92rem;
-      font-weight: 800;
-      color: var(--text);
-      line-height: 1.25;
-      margin-bottom: 0.2rem;
+    .achievement-card.col-cyan .ach-counter-pill {
+      color: var(--cyan);
+      border-color: rgba(56, 189, 248, 0.35);
     }
 
-    .ach-info-group p {
-      font-size: 0.75rem;
-      color: var(--muted);
-      line-height: 1.36;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+    .ach-ref-list {
+      flex: 1;
+      overflow-y: auto;
+      padding-right: 3px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.34rem;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(245, 158, 11, 0.35) transparent;
     }
 
-    /* Interactive Mini Thumbnail Strip inside each big box */
-    .ach-thumbs-strip {
-      display: grid;
-      gap: 4px;
-      width: 100%;
-      padding-top: 0.42rem;
-      border-top: 1px dashed rgba(255, 255, 255, 0.08);
+    .ach-ref-list::-webkit-scrollbar {
+      width: 3px;
     }
 
-    .ach-thumbs-strip.cols-1 {
-      grid-template-columns: repeat(1, 56px);
+    .ach-ref-list::-webkit-scrollbar-thumb {
+      background: rgba(245, 158, 11, 0.35);
+      border-radius: 9999px;
     }
 
-    .ach-thumbs-strip.cols-6 {
-      grid-template-columns: repeat(6, 1fr);
-    }
-
-    .ach-thumbs-strip.cols-5 {
-      grid-template-columns: repeat(5, 1fr);
-    }
-
-    .ach-thumb-slot {
-      height: 35px;
-      border-radius: 6px;
-      overflow: hidden;
-      border: 1.5px solid var(--border);
-      background: #06090e;
-      position: relative;
-      transition: all 0.2s ease;
-      opacity: 0.65;
-    }
-
-    .ach-thumb-slot img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .ach-thumb-slot:hover {
-      opacity: 1;
-      border-color: var(--cyan);
-      transform: translateY(-1px);
-    }
-
-    .ach-thumb-slot.active-slot {
-      opacity: 1;
-      border-color: var(--accent);
-      box-shadow: 0 0 10px var(--accent-glow);
-    }
-
-    .ach-slot-num {
-      position: absolute;
-      bottom: 1px;
-      right: 3px;
+    .ach-ref-group-heading {
       font-family: 'Fira Code', monospace;
-      font-size: 0.52rem;
+      font-size: 0.63rem;
       font-weight: 700;
-      color: #ffffff;
-      text-shadow: 0 1px 3px #000000;
-      pointer-events: none;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+      padding-bottom: 2px;
+    }
+
+    .achievement-card.col-cyan .ach-ref-group-heading {
+      color: var(--cyan);
+      border-bottom-color: rgba(56, 189, 248, 0.25);
+    }
+
+    .ach-ref-items {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.18rem;
+    }
+
+    .ach-ref-items li {
+      font-size: 0.72rem;
+      color: var(--text);
+      line-height: 1.28;
+      padding-left: 9px;
+      position: relative;
+    }
+
+    .ach-ref-items li::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .achievement-card.col-cyan .ach-ref-items li::before {
+      color: var(--cyan);
+    }
+
+    .ach-ref-items li span.muted-sub {
+      color: var(--muted);
+      font-size: 0.68rem;
     }
 
     /* Right Panel: Vertical Upward-Scrolling Loop Reel Beside Contest */
@@ -1657,7 +1672,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0.65rem 0.9rem;
+      padding: 0.62rem 0.8rem;
       background: rgba(6, 9, 14, 0.9);
       border-bottom: 1px solid var(--border);
       flex-shrink: 0;
@@ -1666,7 +1681,7 @@
 
     .all-ach-reel-title {
       font-family: 'Fira Code', monospace;
-      font-size: 0.74rem;
+      font-size: 0.7rem;
       font-weight: 700;
       letter-spacing: 0.05em;
       text-transform: uppercase;
@@ -1677,11 +1692,11 @@
 
     .all-ach-reel-badge {
       font-family: 'Fira Code', monospace;
-      font-size: 0.62rem;
+      font-size: 0.58rem;
       color: var(--accent);
       background: var(--gradient-subtle);
       border: 1px solid rgba(245, 158, 11, 0.35);
-      padding: 2px 7px;
+      padding: 2px 6px;
       border-radius: 9999px;
       font-weight: 700;
     }
@@ -1690,7 +1705,7 @@
       flex: 1;
       overflow: hidden;
       position: relative;
-      padding: 0.65rem 0.75rem;
+      padding: 0.55rem 0.65rem;
     }
 
     .all-ach-reel-viewport::before,
@@ -1699,7 +1714,7 @@
       position: sticky;
       left: 0;
       right: 0;
-      height: 18px;
+      height: 16px;
       z-index: 2;
       pointer-events: none;
       display: block;
@@ -1718,7 +1733,7 @@
     .all-ach-reel-track {
       display: flex;
       flex-direction: column;
-      gap: 0.75rem;
+      gap: 0.65rem;
       animation: scrollReelUp 38s linear infinite;
       will-change: transform;
     }
@@ -1728,43 +1743,36 @@
     }
 
     .reel-item-card {
-      background: var(--card-bg);
+      background: #04060a;
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
       position: relative;
-      height: 132px;
+      height: 126px;
+      padding: 4px;
       flex-shrink: 0;
-      transition: all 0.25s ease;
-    }
-
-    .reel-item-card:hover {
-      border-color: transparent;
-      background: linear-gradient(var(--card-bg), var(--card-bg)) padding-box, var(--gradient-primary) border-box;
-      transform: scale(1.02);
-      box-shadow: var(--glow);
     }
 
     .reel-item-card img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
     }
 
     .reel-item-tag {
       position: absolute;
-      bottom: 8px;
-      left: 8px;
-      max-width: calc(100% - 16px);
+      bottom: 6px;
+      left: 6px;
+      max-width: calc(100% - 12px);
       background: var(--gradient-primary);
       color: #06090e;
       font-family: 'Fira Code', monospace;
-      font-size: 0.64rem;
+      font-size: 0.58rem;
       font-weight: 800;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      padding: 3px 8px;
+      padding: 2px 7px;
       border-radius: 5px;
       white-space: nowrap;
       overflow: hidden;
@@ -1772,177 +1780,35 @@
       box-shadow: 0 3px 10px rgba(0, 0, 0, 0.55);
     }
 
-    /* Lightbox Modal with Prev/Next Gallery Controls */
-    .lightbox-modal {
-      position: fixed;
-      inset: 0;
-      background: rgba(6, 9, 14, 0.88);
-      backdrop-filter: blur(14px);
-      z-index: 10000;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem;
-      opacity: 0;
-      transition: opacity 0.25s ease;
-    }
-
-    .lightbox-modal.active {
-      display: flex;
-      opacity: 1;
-    }
-
-    .lightbox-container {
-      background: var(--detail-bg);
-      border: 1px solid transparent;
-      background: linear-gradient(var(--detail-bg), var(--detail-bg)) padding-box, var(--gradient-primary) border-box;
-      border-radius: 20px;
-      max-width: 900px;
-      width: 100%;
-      max-height: 90vh;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      box-shadow: 0 0 50px rgba(56, 189, 248, 0.35);
-      position: relative;
-      animation: modalZoom 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    @keyframes modalZoom {
-      from { transform: scale(0.92); opacity: 0; }
-      to { transform: scale(1); opacity: 1; }
-    }
-
-    .lightbox-close-btn {
-      position: absolute;
-      top: 14px;
-      right: 16px;
-      background: rgba(15, 23, 42, 0.85);
-      border: 1px solid var(--border);
-      color: var(--text);
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-      cursor: pointer;
-      z-index: 10;
-      transition: all 0.2s ease;
-    }
-
-    .lightbox-close-btn:hover {
-      background: var(--accent);
-      color: #06090e;
-      border-color: transparent;
-      transform: rotate(90deg);
-    }
-
-    .lightbox-image-stage {
-      width: 100%;
-      height: 60vh;
-      max-height: 62vh;
-      background: #04060a;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      position: relative;
-      user-select: none;
-    }
-
-    .lightbox-image-stage img {
-      max-width: 100%;
-      max-height: 100%;
-      object-fit: contain;
-      display: block;
-    }
-
-    /* Lightbox Prev / Next Navigation Buttons */
-    .lightbox-nav-btn {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      background: rgba(15, 23, 42, 0.85);
-      border: 1px solid var(--border);
-      color: var(--text);
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Fira Code', monospace;
-      font-size: 1.35rem;
-      font-weight: 700;
-      z-index: 10;
-      transition: all 0.2s ease;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
-    }
-
-    .lightbox-nav-btn:hover {
-      background: var(--gradient-primary);
-      color: #06090e;
-      border-color: transparent;
-      box-shadow: 0 0 18px var(--accent-glow);
-      transform: translateY(-50%) scale(1.08);
-    }
-
-    .lightbox-prev {
-      left: 16px;
-    }
-
-    .lightbox-next {
-      right: 16px;
-    }
-
-    .lightbox-caption-box {
-      padding: 1.15rem 1.6rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-      border-top: 1px solid var(--border);
-      background: var(--detail-bg);
-    }
-
-    .lightbox-caption-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-
-    .lightbox-caption-tag {
-      font-family: 'Fira Code', monospace;
-      font-size: 0.72rem;
-      color: var(--accent);
-      letter-spacing: 0.06em;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-
-    .lightbox-caption-counter {
-      font-family: 'Fira Code', monospace;
-      font-size: 0.72rem;
-      color: var(--cyan);
-      font-weight: 700;
-      background: rgba(56, 189, 248, 0.1);
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      padding: 2px 10px;
-      border-radius: 9999px;
-    }
-
-    .lightbox-caption-title {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--text);
-    }
-
-    .lightbox-caption-desc {
-      font-size: 0.85rem;
-      color: var(--muted);
-      line-height: 1.45;
+    @media (min-width: 1195px) and (max-height: 820px) {
+      .ach-header-bar {
+        margin-bottom: 0.3rem;
+      }
+      #view-achievements .section-title {
+        font-size: 1.45rem;
+      }
+      .achievements-master-layout {
+        max-height: calc(100vh - 178px);
+        min-height: 390px;
+      }
+      .achievement-card {
+        padding: 0.52rem 0.68rem;
+        gap: 0.34rem;
+      }
+      .ach-ref-emblem {
+        width: 34px;
+        height: 34px;
+      }
+      .ach-ref-title {
+        font-size: 0.84rem;
+      }
+      .achievement-thumb-box {
+        height: 175px;
+      }
+      .ach-ref-items li {
+        font-size: 0.67rem;
+        line-height: 1.24;
+      }
     }
 
     .page-bottom-nav {
@@ -2116,7 +1982,7 @@
       }
 
       .achievement-thumb-box {
-        height: 230px;
+        height: 250px;
         flex: none;
       }
 
@@ -2215,7 +2081,7 @@
       }
 
       .achievement-thumb-box {
-        height: 220px;
+        height: 230px;
         flex: none;
       }
 
@@ -2262,20 +2128,6 @@
         flex-direction: column;
         gap: 0.35rem;
         text-align: center;
-      }
-
-      .lightbox-modal {
-        padding: 1rem;
-      }
-
-      .lightbox-image-stage {
-        height: 48vh;
-      }
-
-      .lightbox-nav-btn {
-        width: 38px;
-        height: 38px;
-        font-size: 1.15rem;
       }
     }
   </style>
@@ -2602,10 +2454,12 @@
         </div>
       </div>
 
-      <!-- 2. ACHIEVEMENTS VIEW ("MY SCHOOLS" TOWER + 3 ACHIEVEMENT BOXES + VERTICAL LOOPING REEL BESIDE CONTEST) -->
+      <!-- 2. ACHIEVEMENTS VIEW ("MY SCHOOLS" LEFT + WIDE 3 REFERENCE-STYLE COLUMNS MIDDLE + LOOPING REEL RIGHT) -->
       <div id="view-achievements" class="view-panel">
-        <div class="mono-tag">MY RECOGNITION &amp; MILESTONES</div>
-        <h2 class="section-title"><span class="gradient-text">Achievements</span></h2>
+        <div class="ach-header-bar">
+          <h2 class="section-title"><span class="gradient-text">Achievements</span></h2>
+          <span class="mono-tag">// RECOGNITION &amp; MILESTONES</span>
+        </div>
 
         <div class="achievements-master-layout">
 
@@ -2616,18 +2470,13 @@
               <span class="schools-tower-badge"> Schools;</span>
             </div>
 
-            <!-- column-reverse renders item 01 at the BOTTOM and item 03 at the TOP -->
             <div class="schools-tower-body" id="schoolsTrack">
-              <!-- 01 (BOTTOM): Natividad Central School -->
-              <div class="school-node-card tier-base" onclick="openSchoolLightbox(0)">
+              <div class="school-node-card tier-base">
                 <div class="school-logo-orb">
                   <img src="ncs.jpg" alt="Natividad Central School Logo" />
                 </div>
                 <div class="school-node-details">
-                  <div class="school-node-meta">
-                    <span class="school-stage-pill">Elementary</span>
-                    <span class="school-expand-icon">&#x2922;</span>
-                  </div>
+                  <span class="school-stage-pill">Elementary</span>
                   <h4>Natividad Central School</h4>
                   <p>I graduated from Natividad Central School in the year 2019-2020.</p>
                 </div>
@@ -2635,16 +2484,12 @@
 
               <div class="school-uplink-step">&uarr;SECONDARY</div>
 
-              <!-- 02 (MIDDLE): Movers Academy Incorporated -->
-              <div class="school-node-card tier-mid" onclick="openSchoolLightbox(1)">
+              <div class="school-node-card tier-mid">
                 <div class="school-logo-orb">
                   <img src="movers.jpg" alt="Movers Academy Logo" />
                 </div>
                 <div class="school-node-details">
-                  <div class="school-node-meta">
-                    <span class="school-stage-pill">JHS &amp; SHS</span>
-                    <span class="school-expand-icon">&#x2922;</span>
-                  </div>
+                  <span class="school-stage-pill">JHS &amp; SHS</span>
                   <h4>Movers Academy Incorporated</h4>
                   <p>I completed Junior High School and graduated from Senior High School at Movers Academy Incorporated.</p>
                 </div>
@@ -2652,16 +2497,12 @@
 
               <div class="school-uplink-step">&uarr;COLLEGE</div>
 
-              <!-- 03 (TOP): University of the Cordilleras -->
-              <div class="school-node-card tier-top" onclick="openSchoolLightbox(2)">
+              <div class="school-node-card tier-top">
                 <div class="school-logo-orb">
                   <img src="uc.jpg" alt="University of the Cordilleras Logo" />
                 </div>
                 <div class="school-node-details">
-                  <div class="school-node-meta">
-                    <span class="school-stage-pill">College</span>
-                    <span class="school-expand-icon">&#x2922;</span>
-                  </div>
+                  <span class="school-stage-pill">College</span>
                   <h4>University of the Cordilleras</h4>
                   <p>Bachelor of Science in Information Technology, major in Network and Security, from the University of the Cordilleras.</p>
                 </div>
@@ -2669,153 +2510,103 @@
             </div>
           </div>
 
-          <!-- MIDDLE: YOUR 3 ACHIEVEMENT BOXES (ELEMENTARY, JHS & SHS, CONTEST & COMPETITION) -->
+          <!-- MIDDLE: WIDE 3 REFERENCE-STYLE ACHIEVEMENT COLUMNS (ELEM -> CONTEST, AUTO-NEXT FULL PICTURES, NON-EXPANDABLE) -->
           <div class="achievements-grid">
             
+            <!-- COLUMN 01: ELEMENTARY -->
             <div class="achievement-card" id="ach-box-elem">
-              <div class="ach-card-top-bar">
-                <span class="ach-cat-title">Elementary</span>
-                <span class="ach-counter-pill" id="elem-counter">1 / 1</span>
+              <div class="ach-ref-header">
+                <div class="ach-ref-emblem">
+                  <img src="ncs.jpg" alt="Natividad Central School" />
+                </div>
+                <div class="ach-ref-step">01 &mdash; ELEMENTARY</div>
+                <div class="ach-ref-title">Natividad Central School</div>
+                <div class="ach-ref-sub">Graduated 2019&ndash;2020</div>
               </div>
 
-              <div class="achievement-thumb-box" onclick="expandShowcase('ach-box-elem')">
+              <div class="achievement-thumb-box">
                 <img id="elem-main-img" src="elem.jpg" alt="Elementary Achievement" />
-                <div class="achievement-overlay-hint">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-                  Click to Expand
+                <div class="ach-auto-bar">
+                  <span class="ach-auto-title" id="elem-main-title">Elementary Academic Recognition</span>
+                  <span class="ach-counter-pill" id="elem-counter">1 / 1</span>
                 </div>
               </div>
 
-              <div class="achievement-body">
-                <div class="ach-info-group">
-                  <h4 id="elem-main-title">Elementary Academic Recognition</h4>
-                  <p id="elem-main-desc">Completed primary education at Natividad Central School.</p>
-                </div>
-
-                <div class="ach-thumbs-strip cols-1">
-                  <div class="ach-thumb-slot active-slot" onclick="selectAchievement(this, 'ach-box-elem', 1, 1)">
-                    <img src="elem.jpg" data-title="Elementary Academic Recognition" data-desc="Completed primary education at Natividad Central School." alt="Elem 1" />
-                    <span class="ach-slot-num">01</span>
-                  </div>
-                </div>
+              <div class="ach-ref-list">
+                <div class="ach-ref-group-heading">Academic Milestones</div>
+                <ul class="ach-ref-items">
+                  <li>Elementary Academic Recognition <span class="muted-sub">&mdash; Completed Primary Education</span></li>
+                  <li>Natividad Central School <span class="muted-sub">&mdash; Batch 2019&ndash;2020</span></li>
+                </ul>
               </div>
             </div>
 
-            <div class="achievement-card" id="ach-box-jhs">
-              <div class="ach-card-top-bar">
-                <span class="ach-cat-title">Junior High &amp; Senior High</span>
-                <span class="ach-counter-pill" id="jhs-counter">1 / 12</span>
+            <!-- COLUMN 02: JUNIOR HIGH & SENIOR HIGH -->
+            <div class="achievement-card col-cyan" id="ach-box-jhs">
+              <div class="ach-ref-header">
+                <div class="ach-ref-emblem">
+                  <img src="movers.jpg" alt="Movers Academy Incorporated" />
+                </div>
+                <div class="ach-ref-step">02 &mdash; JUNIOR HIGH &amp; SENIOR HIGH</div>
+                <div class="ach-ref-title">Movers Academy Inc.</div>
+                <div class="ach-ref-sub">Academic Honors &amp; Journalism</div>
               </div>
 
-              <div class="achievement-thumb-box" onclick="expandShowcase('ach-box-jhs')">
-                <img id="jhs-main-img" src="9atten1.jpg" alt="JHS Achievement" />
-                <div class="achievement-overlay-hint">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-                  Click to Expand
+              <div class="achievement-thumb-box">
+                <img id="jhs-main-img" src="9atten1.jpg" alt="JHS & SHS Achievement" />
+                <div class="ach-auto-bar">
+                  <span class="ach-auto-title" id="jhs-main-title">JHS 1st Quarter Perfect Attendance</span>
+                  <span class="ach-counter-pill" id="jhs-counter">1 / 12</span>
                 </div>
               </div>
 
-              <div class="achievement-body">
-                <div class="ach-info-group">
-                  <h4 id="jhs-main-title">JHS 1st Quarter With Perfect Attendance Award</h4>
-                  <p id="jhs-main-desc">Awarded With Perfect Attendance Award at Movers Academy Incorporated.</p>
-                </div>
-
-                <div class="ach-thumbs-strip cols-6">
-                  <div class="ach-thumb-slot active-slot" onclick="selectAchievement(this, 'ach-box-jhs', 1, 12)">
-                    <img src="9atten1.jpg" data-title="JHS 1st Quarter With Perfect Attendance Award" data-desc="Awarded With Perfect Attendance Award at Movers Academy Incorporated." alt="JHS 1" />
-                    <span class="ach-slot-num">01</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 2, 12)">
-                    <img src="92honor.jpg" data-title="JHS 2nd Quarter With Honors Award" data-desc="Recognized for strong performance." alt="JHS 2" />
-                    <span class="ach-slot-num">02</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 3, 12)">
-                    <img src="92atten.jpg" data-title="JHS With Perfect Attendance Award" data-desc="Commended for student discipline, and active school participation." alt="JHS 3" />
-                    <span class="ach-slot-num">03</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 4, 12)">
-                    <img src="93rdhonor.jpg" data-title="JHS 3rd Quarter Honors" data-desc="Maintained top academic standing during Junior High School 3rd grading quarters." alt="JHS 4" />
-                    <span class="ach-slot-num">04</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 5, 12)">
-                    <img src="10honor3.jpg" data-title="JHS 3rd Quarter Honors" data-desc="Certificate of recognition for dedication to academic and extracurricular growth." alt="JHS 5" />
-                    <span class="ach-slot-num">05</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 6, 12)">
-                    <img src="104thhonor.jpg" data-title="JHS 4th Quarter Honors" data-desc="Maintained top academic standing during Junior High School 4th grading quarter." alt="JHS 6" />
-                    <span class="ach-slot-num">06</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 7, 12)">
-                    <img src="104atten.jpg" data-title="JHS With Perfect Attendance Award" data-desc="Commended for student discipline, and active school participation." alt="JHS 7" />
-                    <span class="ach-slot-num">07</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 8, 12)">
-                    <img src="11honor.jpg" data-title="SHS 1st Semester With Honors" data-desc="Maintained top academic standing during Senior High School 1st semester." alt="JHS 8" />
-                    <span class="ach-slot-num">08</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 9, 12)">
-                    <img src="11honor2.jpg" data-title="SHS 2nd Semester With Honors" data-desc="Maintained top academic standing during Senior High School 2nd semester." alt="JHS 9" />
-                    <span class="ach-slot-num">09</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 10, 12)">
-                    <img src="11honor2nd.jpg" data-title="SHS Finals With Honors" data-desc="Maintained top academic standing during Senior High School finals." alt="JHS 10" />
-                    <span class="ach-slot-num">10</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 11, 12)">
-                    <img src="writer.jpg" data-title="Writer/Photojournalist Award" data-desc="Honored for invaluable contributions to the school newspaper and photography club." alt="JHS 11" />
-                    <span class="ach-slot-num">11</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-jhs', 12, 12)">
-                    <img src="grad.jpg" data-title="SHS Graduation Recognition" data-desc="Graduated Senior High School at Movers Academy Incorporated." alt="JHS 12" />
-                    <span class="ach-slot-num">12</span>
-                  </div>
-                </div>
+              <div class="ach-ref-list">
+                <div class="ach-ref-group-heading">Junior High School</div>
+                <ul class="ach-ref-items">
+                  <li>Grade 9 Q1 &amp; Q2 <span class="muted-sub">&mdash; With Honors &amp; Perfect Attendance</span></li>
+                  <li>Grade 9 Q3 <span class="muted-sub">&mdash; With Honors</span></li>
+                  <li>Grade 10 Q3 &amp; Q4 <span class="muted-sub">&mdash; With Honors &amp; Perfect Attendance</span></li>
+                </ul>
+                <div class="ach-ref-group-heading">Senior High &amp; Special Awards</div>
+                <ul class="ach-ref-items">
+                  <li>SHS 1st Sem, 2nd Sem &amp; Finals <span class="muted-sub">&mdash; With Honors</span></li>
+                  <li>Writer / Photojournalist Award <span class="muted-sub">&mdash; School Paper &amp; Photo Club</span></li>
+                  <li>SHS Graduation Recognition <span class="muted-sub">&mdash; Movers Academy Inc.</span></li>
+                </ul>
               </div>
             </div>
 
-            <div class="achievement-card" id="ach-box-contest">
-              <div class="ach-card-top-bar">
-                <span class="ach-cat-title">Contest &amp; Competition</span>
-                <span class="ach-counter-pill" id="contest-counter">1 / 5</span>
+            <!-- COLUMN 03: CONTEST & COMPETITION -->
+            <div class="achievement-card col-grad" id="ach-box-contest">
+              <div class="ach-ref-header">
+                <div class="ach-ref-emblem">
+                  <img src="uc.jpg" alt="Competitions & College" />
+                </div>
+                <div class="ach-ref-step">03 &mdash; CONTEST &amp; COMPETITION</div>
+                <div class="ach-ref-title">Stage &amp; Campus Awards</div>
+                <div class="ach-ref-sub">Dance, Pageantry &amp; Championships</div>
               </div>
 
-              <div class="achievement-thumb-box" onclick="expandShowcase('ach-box-contest')">
+              <div class="achievement-thumb-box">
                 <img id="contest-main-img" src="division.jpg" alt="Contest Achievement" />
-                <div class="achievement-overlay-hint">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-                  Click to Expand
+                <div class="ach-auto-bar">
+                  <span class="ach-auto-title" id="contest-main-title">Dance &amp; Choreography Contest</span>
+                  <span class="ach-counter-pill" id="contest-counter">1 / 5</span>
                 </div>
               </div>
 
-              <div class="achievement-body">
-                <div class="ach-info-group">
-                  <h4 id="contest-main-title">Dance &amp; Choreography Contest</h4>
-                  <p id="contest-main-desc">Competed in inter-school dance competitions showcasing discipline and stage teamwork.</p>
-                </div>
-
-                <div class="ach-thumbs-strip cols-5">
-                  <div class="ach-thumb-slot active-slot" onclick="selectAchievement(this, 'ach-box-contest', 1, 5)">
-                    <img src="division.jpg" data-title="Dance & Choreography Contest" data-desc="Competed in inter-school dance competitions showcasing discipline and stage teamwork." alt="Contest 1" />
-                    <span class="ach-slot-num">01</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-contest', 2, 5)">
-                    <img src="champ.jpg" data-title="Hip-Hop Dance Contest" data-desc="Awarded as the champion in the Hip-Hop Dance category." alt="Contest 2" />
-                    <span class="ach-slot-num">02</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-contest', 3, 5)">
-                    <img src="interpret.jpg" data-title="Municipal Meet Tourish Month" data-desc="Awarded as Champion in Interpretative Dance." alt="Contest 3" />
-                    <span class="ach-slot-num">03</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-contest', 4, 5)">
-                    <img src="munis.jpg" data-title="Municipal Meet Hip-Hop Competition" data-desc="Competed in the Municipal Meet Hip-Hop Competition and won as a Champion." alt="Contest 4" />
-                    <span class="ach-slot-num">04</span>
-                  </div>
-                  <div class="ach-thumb-slot" onclick="selectAchievement(this, 'ach-box-contest', 5, 5)">
-                    <img src="pageanttrop.jpg" data-title="Search for Mr. and Ms. Movers Academy 2026" data-desc="Awarded certificate of participation, Mr. Movers 1st Runner-Up 2026, Social Media Award, Mr. Donut Ambassador 2026, and Mr. Frappey 2026." alt="Contest 5" />
-                    <span class="ach-slot-num">05</span>
-                  </div>
-                </div>
+              <div class="ach-ref-list">
+                <div class="ach-ref-group-heading">Dance Championships</div>
+                <ul class="ach-ref-items">
+                  <li>Dance &amp; Choreography Contest <span class="muted-sub">&mdash; Inter-School</span></li>
+                  <li>Hip-Hop Dance Contest <span class="muted-sub">&mdash; Champion</span></li>
+                  <li>Municipal Meet Tourism Month <span class="muted-sub">&mdash; Champion (Interpretative)</span></li>
+                  <li>Municipal Meet Hip-Hop <span class="muted-sub">&mdash; Champion</span></li>
+                </ul>
+                <div class="ach-ref-group-heading">Pageantry &amp; Special Titles</div>
+                <ul class="ach-ref-items">
+                  <li>Mr. &amp; Ms. Movers Academy 2026 <span class="muted-sub">&mdash; 1st Runner-Up, Social Media, Mr. Donut &amp; Mr. Frappey</span></li>
+                </ul>
               </div>
             </div>
 
@@ -2913,26 +2704,6 @@
       </div>
     </div>
   </main>
-
-  <!-- Expanded Image Lightbox Modal with Prev/Next Gallery Controls -->
-  <div id="imageLightboxModal" class="lightbox-modal" onclick="closeLightboxOnBackdrop(event)">
-    <div class="lightbox-container" onclick="event.stopPropagation()">
-      <button class="lightbox-close-btn" onclick="closeImageModal()" title="Close">&times;</button>
-      <div class="lightbox-image-stage">
-        <button class="lightbox-nav-btn lightbox-prev" id="lightboxPrevBtn" onclick="navigateLightbox(-1)" title="Previous Picture">&#10094;</button>
-        <img id="lightboxTargetImg" src="" alt="Expanded View" />
-        <button class="lightbox-nav-btn lightbox-next" id="lightboxNextBtn" onclick="navigateLightbox(1)" title="Next Picture">&#10095;</button>
-      </div>
-      <div class="lightbox-caption-box">
-        <div class="lightbox-caption-header">
-          <span class="lightbox-caption-tag" id="lightboxTag">ACHIEVEMENT</span>
-          <span class="lightbox-caption-counter" id="lightboxCounter">1 / 1</span>
-        </div>
-        <h3 class="lightbox-caption-title" id="lightboxTitle">Achievement Title</h3>
-        <p class="lightbox-caption-desc" id="lightboxDesc">Detailed description of the recognition or badge.</p>
-      </div>
-    </div>
-  </div>
 
   <footer>
     <div>&copy; Steven Gennesie B. Laña</div>
@@ -3090,237 +2861,88 @@
       document.getElementById('card3Desc').innerText = data.c3D;
     }
 
-    // Build seamless upward-scrolling loop track from all achievements
-    let allAchievementsList = [];
+    // Achievement slide lists per box (auto-advancing, full picture showing, non-expandable)
+    const achievementSlides = {
+      elem: [
+        { src: 'elem.jpg', title: 'Elementary Academic Recognition' }
+      ],
+      jhs: [
+        { src: '9atten1.jpg', title: 'JHS 1st Quarter Perfect Attendance' },
+        { src: '92honor.jpg', title: 'JHS 2nd Quarter With Honors' },
+        { src: '92atten.jpg', title: 'JHS 2nd Quarter Perfect Attendance' },
+        { src: '93rdhonor.jpg', title: 'JHS 3rd Quarter Honors' },
+        { src: '10honor3.jpg', title: 'JHS Grade 10 3rd Quarter Honors' },
+        { src: '104thhonor.jpg', title: 'JHS Grade 10 4th Quarter Honors' },
+        { src: '104atten.jpg', title: 'JHS Grade 10 Perfect Attendance' },
+        { src: '11honor.jpg', title: 'SHS 1st Semester With Honors' },
+        { src: '11honor2.jpg', title: 'SHS 2nd Semester With Honors' },
+        { src: '11honor2nd.jpg', title: 'SHS Finals With Honors' },
+        { src: 'writer.jpg', title: 'Writer / Photojournalist Award' },
+        { src: 'grad.jpg', title: 'SHS Graduation Recognition' }
+      ],
+      contest: [
+        { src: 'division.jpg', title: 'Dance & Choreography Contest' },
+        { src: 'champ.jpg', title: 'Hip-Hop Dance Contest Champion' },
+        { src: 'interpret.jpg', title: 'Municipal Meet Interpretative Champion' },
+        { src: 'munis.jpg', title: 'Municipal Meet Hip-Hop Champion' },
+        { src: 'pageanttrop.jpg', title: 'Mr. & Ms. Movers Academy 2026 Awards' }
+      ]
+    };
 
+    const currentSlideIdx = { elem: 0, jhs: 0, contest: 0 };
+
+    function updateBoxAutoSlide(key) {
+      const list = achievementSlides[key];
+      if (!list || list.length === 0) return;
+
+      const idx = currentSlideIdx[key] % list.length;
+      const item = list[idx];
+
+      const imgEl = document.getElementById(key + '-main-img');
+      const titleEl = document.getElementById(key + '-main-title');
+      const counterEl = document.getElementById(key + '-counter');
+
+      if (imgEl) {
+        imgEl.style.opacity = '0.35';
+        setTimeout(() => {
+          imgEl.src = item.src;
+          imgEl.alt = item.title;
+          imgEl.style.opacity = '1';
+        }, 140);
+      }
+      if (titleEl) titleEl.innerText = item.title;
+      if (counterEl) counterEl.innerText = `${idx + 1} / ${list.length}`;
+    }
+
+    setInterval(() => {
+      currentSlideIdx.elem = (currentSlideIdx.elem + 1) % achievementSlides.elem.length;
+      currentSlideIdx.jhs = (currentSlideIdx.jhs + 1) % achievementSlides.jhs.length;
+      currentSlideIdx.contest = (currentSlideIdx.contest + 1) % achievementSlides.contest.length;
+
+      updateBoxAutoSlide('elem');
+      updateBoxAutoSlide('jhs');
+      updateBoxAutoSlide('contest');
+    }, 2800);
+
+    // Populate seamless upward-scrolling loop track on the right beside Contest
     function initAchievementsLoopReel() {
-      const boxConfigs = [
-        { id: 'ach-box-elem', cat: 'ELEMENTARY' },
-        { id: 'ach-box-jhs', cat: 'JHS & SHS' },
-        { id: 'ach-box-contest', cat: 'CONTEST' }
+      const allItems = [
+        ...achievementSlides.elem,
+        ...achievementSlides.jhs,
+        ...achievementSlides.contest
       ];
 
-      allAchievementsList = [];
-      boxConfigs.forEach(cfg => {
-        const box = document.getElementById(cfg.id);
-        if (!box) return;
-        box.querySelectorAll('.ach-thumb-slot img').forEach(img => {
-          allAchievementsList.push({
-            src: img.getAttribute('src'),
-            title: img.getAttribute('data-title') || 'Achievement',
-            desc: img.getAttribute('data-desc') || '',
-            cat: cfg.cat
-          });
-        });
-      });
-
       const track = document.getElementById('allAchievementsReelTrack');
-      if (!track || allAchievementsList.length === 0) return;
+      if (!track || allItems.length === 0) return;
 
-      const repeatedItems = [...allAchievementsList, ...allAchievementsList];
-      track.innerHTML = repeatedItems.map((item, idx) => {
-        const realIdx = idx % allAchievementsList.length;
-        return `
-          <div class="reel-item-card" onclick="openReelLightbox(${realIdx})">
-            <img src="${item.src}" alt="${item.title}" />
-            <span class="reel-item-tag">${item.title}</span>
-          </div>
-        `;
-      }).join('');
+      const repeatedItems = [...allItems, ...allItems];
+      track.innerHTML = repeatedItems.map(item => `
+        <div class="reel-item-card">
+          <img src="${item.src}" alt="${item.title}" />
+          <span class="reel-item-tag">${item.title}</span>
+        </div>
+      `).join('');
     }
-
-    // Track active gallery mode ('box', 'schools', or 'reel') & index for Lightbox navigation
-    let activeLightboxMode = null;
-    let activeLightboxBoxId = null;
-    let activeLightboxIndex = 0;
-
-    function openReelLightbox(index) {
-      if (allAchievementsList.length === 0) return;
-      activeLightboxMode = 'reel';
-      activeLightboxBoxId = null;
-      activeLightboxIndex = index;
-
-      renderLightboxFromReel();
-      document.getElementById('imageLightboxModal').classList.add('active');
-    }
-
-    function renderLightboxFromReel() {
-      const total = allAchievementsList.length;
-      if (total === 0) return;
-
-      const item = allAchievementsList[activeLightboxIndex];
-      document.getElementById('lightboxTargetImg').src = item.src;
-      document.getElementById('lightboxTitle').innerText = item.title;
-      document.getElementById('lightboxTag').innerText = 'ALL ACHIEVEMENTS // ' + item.cat;
-      document.getElementById('lightboxDesc').innerText = item.desc;
-      document.getElementById('lightboxCounter').innerText = `${activeLightboxIndex + 1} / ${total}`;
-
-      document.getElementById('lightboxPrevBtn').style.display = 'flex';
-      document.getElementById('lightboxNextBtn').style.display = 'flex';
-    }
-
-    function selectAchievement(slotEl, boxId, index, total, shouldExpand = true) {
-      const box = document.getElementById(boxId);
-      if (!box) return;
-
-      const thumbImg = slotEl.querySelector('img');
-      const src = thumbImg.getAttribute('src');
-      const title = thumbImg.getAttribute('data-title') || 'Achievement';
-      const desc = thumbImg.getAttribute('data-desc') || '';
-
-      if (shouldExpand && slotEl.classList.contains('active-slot')) {
-        expandShowcase(boxId);
-        return;
-      }
-
-      box.querySelectorAll('.ach-thumb-slot').forEach(s => s.classList.remove('active-slot'));
-      slotEl.classList.add('active-slot');
-
-      const mainImg = box.querySelector('.achievement-thumb-box img');
-      const mainTitle = box.querySelector('.ach-info-group h4');
-      const mainDesc = box.querySelector('.ach-info-group p');
-      const counter = box.querySelector('.ach-counter-pill');
-
-      if (mainImg) mainImg.src = src;
-      if (mainTitle) mainTitle.innerText = title;
-      if (mainDesc) mainDesc.innerText = desc;
-      if (counter) counter.innerText = `${index} / ${total}`;
-    }
-
-    function expandShowcase(boxId) {
-      const box = document.getElementById(boxId);
-      if (!box) return;
-
-      const slots = Array.from(box.querySelectorAll('.ach-thumb-slot'));
-      let currentIdx = slots.findIndex(s => s.classList.contains('active-slot'));
-      if (currentIdx === -1) currentIdx = 0;
-
-      activeLightboxMode = 'box';
-      activeLightboxBoxId = boxId;
-      activeLightboxIndex = currentIdx;
-
-      renderLightboxFromBox();
-      document.getElementById('imageLightboxModal').classList.add('active');
-    }
-
-    function renderLightboxFromBox() {
-      const box = document.getElementById(activeLightboxBoxId);
-      if (!box) return;
-
-      const slots = Array.from(box.querySelectorAll('.ach-thumb-slot'));
-      const total = slots.length;
-      if (total === 0) return;
-
-      const currentSlot = slots[activeLightboxIndex];
-      const thumbImg = currentSlot.querySelector('img');
-      const src = thumbImg ? (thumbImg.getAttribute('src') || thumbImg.src) : '';
-      const title = thumbImg ? (thumbImg.getAttribute('data-title') || 'Achievement Preview') : 'Achievement Preview';
-      const desc = thumbImg ? (thumbImg.getAttribute('data-desc') || '') : '';
-      const tag = box.querySelector('.ach-cat-title') ? box.querySelector('.ach-cat-title').innerText : 'ACHIEVEMENT';
-
-      document.getElementById('lightboxTargetImg').src = src;
-      document.getElementById('lightboxTitle').innerText = title;
-      document.getElementById('lightboxTag').innerText = tag;
-      document.getElementById('lightboxDesc').innerText = desc;
-      document.getElementById('lightboxCounter').innerText = `${activeLightboxIndex + 1} / ${total}`;
-
-      const prevBtn = document.getElementById('lightboxPrevBtn');
-      const nextBtn = document.getElementById('lightboxNextBtn');
-      if (total <= 1) {
-        prevBtn.style.display = 'none';
-        nextBtn.style.display = 'none';
-      } else {
-        prevBtn.style.display = 'flex';
-        nextBtn.style.display = 'flex';
-      }
-
-      selectAchievement(currentSlot, activeLightboxBoxId, activeLightboxIndex + 1, total, false);
-    }
-
-    // Open & cycle through the 3 My Schools nodes in the Lightbox
-    function openSchoolLightbox(index) {
-      activeLightboxMode = 'schools';
-      activeLightboxBoxId = null;
-      activeLightboxIndex = index;
-
-      renderLightboxFromSchools();
-      document.getElementById('imageLightboxModal').classList.add('active');
-    }
-
-    function renderLightboxFromSchools() {
-      const nodes = Array.from(document.querySelectorAll('#schoolsTrack .school-node-card'));
-      const total = nodes.length;
-      if (total === 0) return;
-
-      const node = nodes[activeLightboxIndex];
-      const img = node.querySelector('img');
-      const src = img ? (img.getAttribute('src') || img.src) : '';
-      const tag = node.querySelector('.school-stage-pill') ? node.querySelector('.school-stage-pill').innerText : 'MY SCHOOLS';
-      const title = node.querySelector('h4') ? node.querySelector('h4').innerText : 'School';
-      const desc = node.querySelector('p') ? node.querySelector('p').innerText : '';
-
-      document.getElementById('lightboxTargetImg').src = src;
-      document.getElementById('lightboxTitle').innerText = title;
-      document.getElementById('lightboxTag').innerText = 'MY SCHOOLS // ' + tag;
-      document.getElementById('lightboxDesc').innerText = desc;
-      document.getElementById('lightboxCounter').innerText = `${activeLightboxIndex + 1} / ${total}`;
-
-      document.getElementById('lightboxPrevBtn').style.display = 'flex';
-      document.getElementById('lightboxNextBtn').style.display = 'flex';
-    }
-
-    function navigateLightbox(step) {
-      if (activeLightboxMode === 'reel') {
-        const total = allAchievementsList.length;
-        if (total <= 1) return;
-        activeLightboxIndex = (activeLightboxIndex + step + total) % total;
-        renderLightboxFromReel();
-        return;
-      }
-
-      if (activeLightboxMode === 'schools') {
-        const nodes = Array.from(document.querySelectorAll('#schoolsTrack .school-node-card'));
-        const total = nodes.length;
-        if (total <= 1) return;
-        activeLightboxIndex = (activeLightboxIndex + step + total) % total;
-        renderLightboxFromSchools();
-        return;
-      }
-
-      if (activeLightboxMode === 'box' && activeLightboxBoxId) {
-        const box = document.getElementById(activeLightboxBoxId);
-        if (!box) return;
-        const slots = Array.from(box.querySelectorAll('.ach-thumb-slot'));
-        const total = slots.length;
-        if (total <= 1) return;
-        activeLightboxIndex = (activeLightboxIndex + step + total) % total;
-        renderLightboxFromBox();
-      }
-    }
-
-    function closeImageModal() {
-      const modal = document.getElementById('imageLightboxModal');
-      modal.classList.remove('active');
-      activeLightboxMode = null;
-      activeLightboxBoxId = null;
-    }
-
-    function closeLightboxOnBackdrop(event) {
-      closeImageModal();
-    }
-
-    window.addEventListener('keydown', (e) => {
-      const modal = document.getElementById('imageLightboxModal');
-      if (!modal || !modal.classList.contains('active')) return;
-
-      if (e.key === 'Escape') {
-        closeImageModal();
-      } else if (e.key === 'ArrowRight') {
-        navigateLightbox(1);
-      } else if (e.key === 'ArrowLeft') {
-        navigateLightbox(-1);
-      }
-    });
 
     initAchievementsLoopReel();
     updateBottomNav();
